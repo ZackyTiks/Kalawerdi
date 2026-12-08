@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kalawerdi · Penulis</title>
+<meta name="description" content="Kalawerdi — penulis yang merangkai makna dari setiap kala. Baca karya di Wattpad.">
+<meta name="theme-color" content="#091114">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg1:#091114;--bg2:#112026;
+  --gold:#d4a853;--ivory:#f4efe6;
+  --muted:rgba(244,239,230,.68);
+  --line:rgba(244,239,230,.14);
+  --glass:rgba(244,239,230,.05);
+  --serif:'Cormorant Garamond','Playfair Display',Georgia,serif;
+  --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  min-height:100vh;min-height:100dvh;font-family:var(--sans);color:var(--ivory);
+  background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 100%) fixed;
+  overflow-x:hidden;
+}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+main{
+  position:relative;z-index:1;max-width:460px;margin:0 auto;
+  padding:calc(44px + env(safe-area-inset-top,0px)) 20px calc(36px + env(safe-area-inset-bottom,0px));
+  display:flex;flex-direction:column;align-items:center;
+}
+.avatar{
+  position:relative;width:112px;height:112px;border-radius:50%;
+  padding:4px;background:conic-gradient(from 200deg,var(--gold),rgba(212,168,83,.15),var(--gold));
+  box-shadow:0 0 38px rgba(212,168,83,.28),0 0 90px rgba(212,168,83,.12);
+  animation:halo 5s ease-in-out infinite;
+}
+@keyframes halo{50%{box-shadow:0 0 52px rgba(212,168,83,.42),0 0 110px rgba(212,168,83,.18)}}
+.avatar .ph{
+  width:100%;height:100%;border-radius:50%;overflow:hidden;background:var(--bg2);
+  border:3px solid var(--bg1);display:grid;place-items:center;
+  font-family:var(--serif);font-size:2.6rem;color:var(--gold);
+}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+h1{
+  margin-top:20px;font-family:var(--serif);font-weight:600;font-size:2.5rem;
+  letter-spacing:.06em;line-height:1;text-align:center;
+}
+.role{margin-top:8px;font-size:.82rem;color:var(--gold);letter-spacing:.04em}
+.bio{
+  margin-top:14px;text-align:center;font-size:.93rem;line-height:1.65;color:var(--muted);max-width:34ch;
+}
+.sym-btn{
+  margin-top:16px;display:inline-flex;align-items:center;gap:7px;cursor:pointer;
+  font:500 .78rem var(--sans);color:var(--ivory);background:var(--glass);
+  border:1px solid rgba(212,168,83,.45);border-radius:99px;padding:7px 14px;
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:.25s;
+}
+.sym-btn:hover,.sym-btn:focus-visible{background:rgba(212,168,83,.14);border-color:var(--gold)}
+.sym-btn svg{width:14px;height:14px;stroke:var(--gold)}
+.quote{
+  margin-top:28px;width:100%;padding:22px 22px 16px;border-radius:20px;
+  background:var(--glass);border:1px solid var(--line);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);text-align:center;
+}
+.quote .title{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--gold)}
+.quote blockquote{
+  margin:12px 0 4px;min-height:5.6em;display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-style:italic;font-size:1.32rem;line-height:1.45;
+}
+.quote blockquote span.caret{display:inline-block;width:1px;height:1.1em;background:var(--gold);margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.quote button{
+  margin-top:10px;cursor:pointer;background:none;border:0;color:var(--muted);
+  font:500 .78rem var(--sans);padding:8px 12px;border-radius:99px;display:inline-flex;gap:6px;align-items:center;transition:.2s;
+}
+.quote button:hover,.quote button:focus-visible{color:var(--gold)}
+.quote button svg{width:14px;height:14px}
+.links{margin-top:22px;width:100%;display:flex;flex-direction:column;gap:12px}
+.link{
+  --mx:50%;--my:50%;position:relative;display:flex;align-items:center;gap:14px;
+  padding:16px 18px;border-radius:18px;text-decoration:none;color:var(--ivory);overflow:hidden;
+  background:var(--glass);border:1px solid var(--line);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s;
+}
+.link::before{
+  content:"";position:absolute;inset:0;opacity:0;transition:opacity .3s;pointer-events:none;
+  background:radial-gradient(180px circle at var(--mx) var(--my),rgba(212,168,83,.22),transparent 70%);
+}
+.link:hover::before,.link:focus-visible::before{opacity:1}
+.link:hover,.link:focus-visible{transform:translateY(-2px);border-color:rgba(212,168,83,.55);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.link:active{transform:scale(.985)}
+.link .ic{
+  flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(244,239,230,.07);border:1px solid var(--line);
+}
+.link .ic svg{width:20px;height:20px}
+.link .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.link .tx b{font-weight:600;font-size:.98rem}
+.link .tx small{font-size:.76rem;color:var(--muted)}
+.link.main{
+  padding:20px 18px;border-color:rgba(212,168,83,.6);
+  background:linear-gradient(135deg,rgba(212,168,83,.2),rgba(212,168,83,.06));
+  box-shadow:0 0 0 1px rgba(212,168,83,.12),0 12px 34px rgba(212,168,83,.1);
+}
+.link.main .ic{background:var(--gold);border-color:var(--gold)}
+.link.main .ic svg{stroke:#091114}
+.link.main .tx b{font-family:var(--serif);font-size:1.28rem;font-weight:600}
+.badge{
+  position:absolute;top:10px;right:12px;font-size:.66rem;font-weight:600;color:#091114;
+  background:var(--gold);padding:3px 9px;border-radius:99px;
+}
+.link.main::after{
+  content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(244,239,230,.16),transparent);
+  transform:skewX(-18deg);animation:shine 6s ease-in-out infinite 1.5s;
+}
+@keyframes shine{0%,60%{left:-60%}100%{left:130%}}
+.share{
+  margin-top:26px;display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  font:500 .82rem var(--sans);color:var(--ivory);background:transparent;text-decoration:none;
+  border:1px solid var(--line);border-radius:99px;padding:10px 18px;transition:.25s;
+}
+.share:hover,.share:focus-visible{border-color:var(--gold);color:var(--gold)}
+.share svg{width:15px;height:15px}
+footer{margin-top:22px;font-family:var(--serif);font-style:italic;color:rgba(244,239,230,.45);font-size:.95rem;text-align:center}
+.overlay{
+  position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;
+  background:rgba(5,10,12,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;
+}
+.overlay.open{opacity:1;visibility:visible}
+.card{
+  position:relative;width:100%;max-width:400px;max-height:88dvh;overflow:auto;
+  padding:30px 24px 24px;border-radius:24px;
+  background:linear-gradient(180deg,#14282f,#0c171b);border:1px solid rgba(212,168,83,.4);
+  box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(212,168,83,.08);
+  transform:translateY(16px) scale(.97);transition:transform .35s cubic-bezier(.2,.8,.2,1);
+}
+.overlay.open .card{transform:none}
+.card h2{font-family:var(--serif);font-size:1.7rem;font-weight:600;text-align:center}
+.card .lead{margin:8px 0 18px;text-align:center;font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--gold);line-height:1.4}
+.sym{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.sym svg{flex:none;width:30px;height:30px;stroke:var(--gold);margin-top:2px}
+.sym h3{font-family:var(--serif);font-size:1.2rem;font-weight:600;margin-bottom:3px}
+.sym p{font-size:.86rem;line-height:1.6;color:var(--muted)}
+.close{
+  position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;cursor:pointer;
+  background:var(--glass);border:1px solid var(--line);color:var(--ivory);font-size:1.2rem;line-height:1;transition:.2s;
+}
+.close:hover,.close:focus-visible{border-color:var(--gold);color:var(--gold)}
+.toast{
+  position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));z-index:30;
+  transform:translate(-50%,24px);opacity:0;pointer-events:none;padding:12px 20px;border-radius:99px;
+  background:rgba(17,32,38,.94);border:1px solid rgba(212,168,83,.5);color:var(--ivory);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:.88rem;white-space:nowrap;
+  transition:.4s cubic-bezier(.2,.8,.2,1);
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (min-width:700px){main{padding-top:64px}h1{font-size:3rem}}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<main>
+  <div class="avatar">
+    <div class="ph">
+      <img src="avatar.jpg" alt="Foto Kalawerdi" onerror="this.remove();this.parentNode.textContent='K'">
+    </div>
+  </div>
+  <h1>Kalawerdi</h1>
+  <p class="role">Penulis · Fiksi &amp; Aksara</p>
+  <p class="bio">Bermodal pena dan keris, menatap bintang sambil merangkai makna dari setiap kala.</p>
+  <button class="sym-btn" id="openSym" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.1 5.6L20 9.3l-4.5 3.7 1.5 5.8L12 15.6 7 18.8l1.5-5.8L4 9.3l5.9-.7z"/></svg>
+    Makna Simbol
+  </button>
+
+  <section class="quote" aria-label="Petikan Kala">
+    <div class="title">Petikan Kala</div>
+    <blockquote id="q" aria-live="polite"></blockquote>
+    <button id="shuffle" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg>
+      Acak Kutipan
+    </button>
+  </section>
+
+  <nav class="links" aria-label="Tautan utama">
+    <a class="link main" href="https://www.wattpad.com/user/kalawerdi" target="_blank" rel="noopener">
+      <span class="badge">Karya Utama</span>
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M9 8h7"/></svg></span>
+      <span class="tx"><b>Baca Karya di Wattpad</b><small>Cerita lengkap, terbit berkala</small></span>
+    </a>
+    <a class="link" href="https://www.instagram.com/kalawerdi/" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f4efe6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="#f4efe6"/></svg></span>
+      <span class="tx"><b>Instagram</b><small>Potongan kata dan proses menulis</small></span>
+    </a>
+    <a class="link" id="tiktok" href="#">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#f4efe6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.3 2.6 2 4.4 5 4.7"/></svg></span>
+      <span class="tx"><b>TikTok</b><small>Baca puisi dan kisah singkat</small></span>
+    </a>
+  </nav>
+
+  <a class="share" href="https://karyakarsa.com/kalawerdi" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.8a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10-7.5 10z"/></svg>
+    Donate me
+  </a>
+  <footer>Kala berlalu, aksara tinggal.</footer>
+</main>
+
+<div class="overlay" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="card">
+    <button class="close" id="closeSym" aria-label="Tutup">&times;</button>
+    <h2 id="mt">Makna Kalawerdi</h2>
+    <p class="lead">Kala adalah waktu, werdi adalah makna. Menulis berarti merawat keduanya.</p>
+    <div class="sym">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4c-6 1-11 5-13 11l-2 5 5-2c6-2 10-7 10-14zM9 15l6-6"/></svg>
+      <div><h3>Pena</h3><p>Alat merangkai makna dari setiap kala. Peristiwa yang lewat dijahit menjadi cerita agar tidak hilang.</p></div>
+    </div>
+    <div class="sym">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-1.5 2 1.5 3 0 5s1.5 3 0 5 1.5 3 0 5l-1 2h2l1-2M9 19h6M10.5 22h3"/></svg>
+      <div><h3>Keris</h3><p>Lambang keteguhan. Ia tidak dihunus untuk melukai, tetapi diingat saat rintangan datang dan hati perlu bertahan.</p></div>
+    </div>
+    <div class="sym">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.1 5.6L20 9.3l-4.5 3.7 1.5 5.8L12 15.6 7 18.8l1.5-5.8L4 9.3l5.9-.7z"/></svg>
+      <div><h3>Bintang</h3><p>Arah pandang ke atas. Setiap tulisan adalah langkah kecil menuju puncak yang masih jauh tetapi terlihat.</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status">Masih proses nih</div>
+
+<script>
+(function(){
+  'use strict';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var cv = document.getElementById('sky'), cx = cv.getContext('2d');
+  var W, H, dpr, stars = [], shoot = null, nextShoot = 0;
+  var px = 0, py = 0, tx = 0, ty = 0;
+
+  function resize(){
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = innerWidth; H = innerHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    cx.setTransform(dpr,0,0,dpr,0,0);
+    var n = Math.round(Math.min(160, W * H / 7000));
+    stars = [];
+    for (var i = 0; i < n; i++){
+      var z = Math.random();
+      stars.push({
+        x: Math.random()*W, y: Math.random()*H, z: z,
+        r: .4 + z*1.3, a: .3 + Math.random()*.6,
+        sp: .4 + Math.random()*1.4, ph: Math.random()*6.28,
+        gold: Math.random() < .12
+      });
+    }
+  }
+  function move(x, y){ tx = (x / W - .5); ty = (y / H - .5); }
+  addEventListener('mousemove', function(e){ move(e.clientX, e.clientY); }, {passive:true});
+  addEventListener('touchmove', function(e){ var t = e.touches[0]; move(t.clientX, t.clientY); }, {passive:true});
+  addEventListener('touchstart', function(e){ var t = e.touches[0]; move(t.clientX, t.clientY); }, {passive:true});
+  addEventListener('resize', resize);
+
+  function draw(t){
+    cx.clearRect(0,0,W,H);
+    px += (tx - px) * .04; py += (ty - py) * .04;
+    for (var i = 0; i < stars.length; i++){
+      var s = stars[i];
+      var ox = -px * 36 * s.z, oy = -py * 36 * s.z;
+      var x = ((s.x + ox) % W + W) % W, y = ((s.y + oy) % H + H) % H;
+      var tw = reduce ? 1 : .55 + .45 * Math.sin(t/1000 * s.sp + s.ph);
+      cx.globalAlpha = s.a * tw;
+      cx.fillStyle = s.gold ? '#d4a853' : '#f4efe6';
+      cx.beginPath(); cx.arc(x, y, s.r, 0, 6.283); cx.fill();
+    }
+    cx.globalAlpha = 1;
+    if (!reduce){
+      if (!shoot && t > nextShoot){
+        var fromLeft = Math.random() < .5;
+        shoot = { x: Math.random()*W*.7 + W*.1, y: Math.random()*H*.35, vx: (fromLeft?1:-1)*(2.2+Math.random()), vy: 1.1+Math.random()*.6, life: 0 };
+        nextShoot = t + 6000 + Math.random()*9000;
+      }
+      if (shoot){
+        var s2 = shoot; s2.x += s2.vx; s2.y += s2.vy; s2.life++;
+        var f = Math.max(0, 1 - s2.life/110);
+        var g = cx.createLinearGradient(s2.x, s2.y, s2.x - s2.vx*22, s2.y - s2.vy*22);
+        g.addColorStop(0, 'rgba(244,239,230,' + f + ')');
+        g.addColorStop(1, 'rgba(212,168,83,0)');
+        cx.strokeStyle = g; cx.lineWidth = 1.6; cx.lineCap = 'round';
+        cx.beginPath(); cx.moveTo(s2.x, s2.y); cx.lineTo(s2.x - s2.vx*22, s2.y - s2.vy*22); cx.stroke();
+        if (f <= 0) shoot = null;
+      }
+    }
+    requestAnimationFrame(draw);
+  }
+  resize(); nextShoot = 3500;
+  requestAnimationFrame(draw);
+
+  var quotes = [
+    'Waktu tak pernah meminta izin untuk pergi; maka tulislah sebelum ia sempat lupa.',
+    'Pena yang sabar lebih tajam daripada kata yang tergesa.',
+    'Di bawah langit yang sama, setiap orang menulis kisahnya dengan cahaya berbeda.',
+    'Keteguhan bukan berarti tak pernah goyah, melainkan tak pernah lupa arah pulang.',
+    'Malam hanya halaman kosong yang menunggu bintang menjadi tintanya.',
+    'Setiap kala menyimpan makna; tugas kita sekadar mau mendengarkan.',
+    'Yang menatap bintang tak harus tinggi; cukup mau mendongak.'
+  ];
+  var qEl = document.getElementById('q'), last = -1, timer = null;
+  function typeQuote(){
+    var i; do { i = Math.floor(Math.random()*quotes.length); } while (i === last && quotes.length > 1);
+    last = i; clearTimeout(timer);
+    var text = '\u201C' + quotes[i] + '\u201D';
+    if (reduce){ qEl.textContent = text; return; }
+    var box = document.createElement('div'), caret = document.createElement('span');
+    caret.className = 'caret'; qEl.textContent = ''; qEl.appendChild(box);
+    var n = 0;
+    (function step(){
+      box.textContent = text.slice(0, ++n); box.appendChild(caret);
+      if (n < text.length) timer = setTimeout(step, 26);
+      else timer = setTimeout(function(){ caret.remove(); }, 1400);
+    })();
+  }
+  document.getElementById('shuffle').addEventListener('click', typeQuote);
+  typeQuote();
+
+  document.querySelectorAll('.link').forEach(function(el){
+    function set(x, y){
+      var r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', (x - r.left) + 'px');
+      el.style.setProperty('--my', (y - r.top) + 'px');
+    }
+    el.addEventListener('pointermove', function(e){ set(e.clientX, e.clientY); });
+    el.addEventListener('pointerdown', function(e){ set(e.clientX, e.clientY); });
+  });
+
+  var ov = document.getElementById('ov'), openB = document.getElementById('openSym'), closeB = document.getElementById('closeSym');
+  function open(){ ov.classList.add('open'); closeB.focus(); }
+  function close(){ ov.classList.remove('open'); openB.focus(); }
+  openB.addEventListener('click', open);
+  closeB.addEventListener('click', close);
+  ov.addEventListener('click', function(e){ if (e.target === ov) close(); });
+  addEventListener('keydown', function(e){ if (e.key === 'Escape' && ov.classList.contains('open')) close(); });
+  var av = document.querySelector('.avatar');
+  if (window.matchMedia('(hover:hover)').matches){
+    var ht;
+    av.addEventListener('mouseenter', function(){ ht = setTimeout(open, 450); });
+    av.addEventListener('mouseleave', function(){ clearTimeout(ht); });
+  }
+  av.addEventListener('click', open);
+
+  var toast = document.getElementById('toast'), tt;
+  document.getElementById('tiktok').addEventListener('click', function(e){
+    e.preventDefault();
+    toast.classList.add('show'); clearTimeout(tt);
+    tt = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  });
+})();
+</script>
+</body>
+</html>
